@@ -52,20 +52,9 @@ mongodb+srv://DB_USER:DB_PASSWORD@cluster-name.xxxxx.mongodb.net/EmployeeDB?retr
 
 Do not put this URI in frontend files or upload it to GitHub.
 
-## B. Upload project to GitHub
+## B. GitHub repository
 
-From the extracted project root in VS Code terminal:
-
-```bash
-git init
-git add .
-git commit -m "Initial employee management MERN project"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/EmployeeManagementMERN.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub username. Create the GitHub repository first. Do not upload real `.env` files.
+This project is published at https://github.com/ramcharanyangali/EmployeeManagementMERN_DeployReady. For future changes, commit them locally and push the `main` branch. Do not upload real `.env` files.
 
 ## C. Deploy backend on Render
 
